@@ -164,7 +164,7 @@
 		(uuid "40d3fc64-a537-4a5c-ab0e-fbf1649cbd09")
 	)
 	(embedded_fonts no)
-	(model "/nwpi.3dshapes/SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95.wrl"
+	(model "${KIPRJMOD}/Library_nwpi.3dshapes/SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95.step"
 		(offset
 			(xyz 0.84 -0.97 -0)
 		)

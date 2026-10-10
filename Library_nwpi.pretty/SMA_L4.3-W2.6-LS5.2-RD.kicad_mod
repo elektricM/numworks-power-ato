@@ -148,7 +148,7 @@
 		(uuid "ae9457ea-d0b4-4960-b035-7b6e7cb84bbf")
 	)
 	(embedded_fonts no)
-	(model "/nwpi.3dshapes/SMA_L4.3-W2.6-LS5.2-RD.wrl"
+	(model "${KIPRJMOD}/Library_nwpi.3dshapes/SMA_L4.3-W2.6-LS5.2-RD.step"
 		(offset
 			(xyz 0 -0 -0)
 		)

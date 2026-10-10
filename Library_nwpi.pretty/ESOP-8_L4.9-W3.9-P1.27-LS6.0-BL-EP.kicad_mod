@@ -223,7 +223,7 @@
 		(uuid "7f51dcf5-356e-4d4a-9e42-eec285f113e3")
 	)
 	(embedded_fonts no)
-	(model "/nwpi.3dshapes/ESOP-8_L4.9-W3.9-H1.6-LS6.0-P1.27.wrl"
+	(model "${KIPRJMOD}/Library_nwpi.3dshapes/ESOP-8_L4.9-W3.9-H1.6-LS6.0-P1.27.step"
 		(offset
 			(xyz 0 -0 -0)
 		)

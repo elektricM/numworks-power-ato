@@ -12,3 +12,10 @@ fp-info-cache
 *.plt
 DRC.*
 #auto_saved_files#
+
+# Local KiCad state
+.history/
+*.kicad_prl
+
+# Business card design (kept local)
+bizcard/
